@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+    color: #222;
+    line-height: 1.6;
+}
+
+.navbar {
+    background: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    color: #2864c8;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+}
+
+.navbar a:hover {
+    color: #2864c8;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: #dceaff;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.button, button {
+    background: #2864c8;
+    color: white;
+    padding: 11px 22px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.categories, .courses, .contact {
+    padding: 45px 8%;
+    text-align: center;
+}
+
+.category-list, .course-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.category, .course-card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #00000012;
+}
+
+.course-list {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+.course-image {
+    font-size: 42px;
+    background: #eaf1ff;
+    padding: 18px;
+    border-radius: 8px;
+}
+
+.course-card h3 {
+    margin: 12px 0 6px;
+}
+
+.price {
+    color: #2864c8;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+form {
+    max-width: 450px;
+    margin: 20px auto 0;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+input, textarea {
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font: inherit;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #172b4d;
+    color: white;
+}
+
+/* Tablet and mobile screen */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .category-list, .course-list {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar ul {
+        flex-direction: column;
+        text-align: center;
+        gap: 8px;
+    }
+
+    .category-list, .course-list {
+        grid-template-columns: 1fr;
+    }
+}

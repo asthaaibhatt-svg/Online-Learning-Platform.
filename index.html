@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learnify - Online Learning</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h2>Learnify</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <h1>Learn New Skills Online</h1>
+            <p>Improve your knowledge with simple and useful online courses.</p>
+            <a class="button" href="#courses">Explore Courses</a>
+        </section>
+
+        <section class="categories" id="about">
+            <h2>Popular Categories</h2>
+            <div class="category-list">
+                <div class="category">💻 Programming</div>
+                <div class="category">🎨 Designing</div>
+                <div class="category">📊 Data Science</div>
+                <div class="category">🤖 Artificial Intelligence</div>
+            </div>
+        </section>
+
+        <section class="courses" id="courses">
+            <h2>Featured Courses</h2>
+            <div class="course-list">
+                <article class="course-card">
+                    <div class="course-image">💻</div>
+                    <h3>Web Development</h3>
+                    <p>Learn the basics of HTML and CSS.</p>
+                    <p class="price">₹999</p>
+                </article>
+                <article class="course-card">
+                    <div class="course-image">🐍</div>
+                    <h3>Python Basics</h3>
+                    <p>Start programming with Python.</p>
+                    <p class="price">₹799</p>
+                </article>
+                <article class="course-card">
+                    <div class="course-image">🤖</div>
+                    <h3>Introduction to AI</h3>
+                    <p>Understand the basics of Artificial Intelligence.</p>
+                    <p class="price">₹1,199</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <h2>Contact Us</h2>
+            <form>
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" rows="4" placeholder="Write your message"></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Learnify | Online Learning Platform</p>
+    </footer>
+</body>
+</html>
